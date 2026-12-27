@@ -1,0 +1,33 @@
+{
+ "n": 5098,
+ "name": "Animation Studios Guide",
+ "function": "Interactive animation studios guide with educational guidance, myths and truths and FAQs",
+ "palette": "#a4f0c0",
+ "layout": "panel",
+ "port": 50980,
+ "defaults": [
+  30.0,
+  7.5,
+  1.0,
+  10.0
+ ],
+ "result": [
+  22.5,
+  2.25,
+  17.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (studio productions)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M24 100 V44 l36-24 36 24 v56 Z M44 100 V70 h32 v30 M44 52 h.1 M60 52 h.1 M76 52 h.1\" fill=\"none\" stroke=\"#a4f0c0\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M16 100 h88\" stroke=\"#a4f0c0\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
